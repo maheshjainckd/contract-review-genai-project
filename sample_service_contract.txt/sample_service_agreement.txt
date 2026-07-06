@@ -1,0 +1,48 @@
+SERVICE AGREEMENT
+
+This Service Agreement ("Agreement") is entered into on January 15, 2026,
+between TechNova Solutions Pvt. Ltd., located at 42 Cyber Park, Bengaluru
+("Service Provider"), and BrightRetail Inc., located at 118 Market Street,
+Mumbai ("Client").
+
+1. SERVICES
+The Service Provider shall provide software maintenance, cloud hosting and
+technical support services for the Client's e-commerce platform.
+
+2. TERM AND RENEWAL
+The initial term is twelve (12) months from the Effective Date. This
+Agreement shall AUTOMATICALLY RENEW for successive twelve-month periods
+unless either party provides written notice of non-renewal at least ninety
+(90) days before the end of the current term.
+
+3. PAYMENT
+The Client shall pay a fee of $15,000 per month, due within seven (7) days
+of invoice. Late payments shall incur a penalty of 5% per week of delay.
+
+4. TERMINATION
+The Client may terminate this Agreement only after the initial twelve-month
+term, and must pay an early termination fee equal to six (6) months of
+service fees.
+
+5. LIMITATION OF LIABILITY
+The Service Provider's total liability under this Agreement is capped at
+one (1) month of service fees. The Client agrees to indemnify the Service
+Provider against all third-party claims without any limit.
+
+6. DATA USAGE
+The Service Provider may use the Client's data to improve its own products
+and services.
+
+7. INTELLECTUAL PROPERTY
+All work product, code and documentation created under this Agreement shall
+remain the exclusive property of the Service Provider.
+
+8. CONFIDENTIALITY
+Both parties shall keep confidential information secret for a period of
+five (5) years after termination.
+
+9. GOVERNING LAW
+This Agreement shall be governed by the laws of India.
+
+Signed,
+TechNova Solutions Pvt. Ltd.          BrightRetail Inc.
