@@ -6,13 +6,11 @@ from groq import Groq
 
 from utils.prompts import SYSTEM_PROMPT, ANALYSIS_PROMPT
 
-load_dotenv()  # loads GROQ_API_KEY from the .env file
+load_dotenv()  
 
-# If Groq ever retires this model, pick a current one from
-# https://console.groq.com/docs/models and change only this line.
 MODEL_NAME = "openai/gpt-oss-120b"
 
-# Simple guard so very long contracts don't exceed free-tier token limits.
+
 MAX_CHARS = 30000
 
 
@@ -45,7 +43,7 @@ def analyze_contract(contract_text):
              "content": ANALYSIS_PROMPT.format(contract_text=contract_text)},
         ],
         temperature=0.2,  # low temperature = consistent, factual output
-        response_format={"type": "json_object"},  # ask API for valid JSON
+        response_format={"type": "json_object"}, 
     )
 
     raw = response.choices[0].message.content
