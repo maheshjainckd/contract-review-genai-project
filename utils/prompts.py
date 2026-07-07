@@ -1,4 +1,4 @@
-"""All prompt templates in one place, easy to find and tune."""
+
 
 SYSTEM_PROMPT = (
     "You are an AI assistant that helps back-office teams review legal contracts. "
