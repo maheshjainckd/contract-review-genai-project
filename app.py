@@ -1,4 +1,4 @@
-"""Contract Review & Risk Highlighting Tool - Streamlit UI."""
+
 
 import json
 from datetime import datetime
